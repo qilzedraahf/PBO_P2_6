@@ -1,0 +1,12 @@
+config\TestKoneksi.class
+view\FormSiswa$1.class
+config\Koneksi.class
+view\FormSiswa.class
+view\FormKelas$1.class
+view\MenuUtama.class
+model\Kelas.class
+model\Siswa.class
+controller\SiswaController.class
+com\aplikasidatasiswa\AplikasiDataSiswa.class
+controller\KelasController.class
+view\FormKelas.class
